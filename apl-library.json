@@ -1,0 +1,20 @@
+{
+  "name": "fastjsonschema",
+  "package": "fastjsonschema",
+  "version": "1.0.0",
+  "title": "مكتبة fastjsonschema للغة APL",
+  "description": "مكتبة fastjsonschema للغة APL. كلمات عربية للغة APL تلف حزمة fastjsonschema.",
+  "entry": "fastjsonschema_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastjsonschema"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastjsonschema"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastjsonschema"
+}
